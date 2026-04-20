@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Don Juan | Cortes Nobres</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" href="assets/images/logo.png" type="image/png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONTES -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-content">
+    <img src="assets/images/logo.png" class="logo-header">
+    <div>
+      <h1>Don Juan</h1>
+      <span>Cortes Nobres</span>
+    </div>
+  </div>
+</header>
+
+<section class="banner">
+  <h2>Os melhores cortes nobres</h2>
+  <p>Direto para sua mesa com qualidade premium</p>
+</section>
+
+<section class="produtos-container">
+
+  <h2>Carnes</h2>
+  <div class="produtos">
+
+    <div class="produto">
+      <img src="assets/images/ancho.jpg">
+      <h3>Ancho 700</h3>
+      <p>R$ 85,00</p>
+      <div class="quantidade">
+        <button onclick="diminuir(this)">-</button>
+        <span>1</span>
+        <button onclick="aumentar(this)">+</button>
+      </div>
+      <button onclick="addCarrinho(this,'Ancho 700',85)">Adicionar</button>
+    </div>
+
+    <div class="produto">
+      <img src="assets/images/picanha.jpg">
+      <h3>Picanha Angus</h3>
+      <p>R$ 160,00</p>
+      <div class="quantidade">
+        <button onclick="diminuir(this)">-</button>
+        <span>1</span>
+        <button onclick="aumentar(this)">+</button>
+      </div>
+      <button onclick="addCarrinho(this,'Picanha Angus',160)">Adicionar</button>
+    </div>
+
+    <div class="produto">
+      <img src="assets/images/maminha.jpg">
+      <h3>Maminha</h3>
+      <p>R$ 85,00</p>
+      <div class="quantidade">
+        <button onclick="diminuir(this)">-</button>
+        <span>1</span>
+        <button onclick="aumentar(this)">+</button>
+      </div>
+      <button onclick="addCarrinho(this,'Maminha',85)">Adicionar</button>
+    </div>
+
+  </div>
+
+  <h2>Guarnições</h2>
+  <div class="produtos">
+
+    <div class="produto">
+      <img src="assets/images/linguica.jpg">
+      <h3>Linguiça</h3>
+      <p>R$ 25,00</p>
+      <div class="quantidade">
+        <button onclick="diminuir(this)">-</button>
+        <span>1</span>
+        <button onclick="aumentar(this)">+</button>
+      </div>
+      <button onclick="addCarrinho(this,'Linguiça',25)">Adicionar</button>
+    </div>
+
+    <div class="produto">
+      <img src="assets/images/queijo-coalho.jpg">
+      <h3>Queijo Coalho</h3>
+      <p>R$ 32,00</p>
+      <div class="quantidade">
+        <button onclick="diminuir(this)">-</button>
+        <span>1</span>
+        <button onclick="aumentar(this)">+</button>
+      </div>
+      <button onclick="addCarrinho(this,'Queijo Coalho',32)">Adicionar</button>
+    </div>
+
+    <div class="produto">
+      <img src="assets/images/pao-alho.jpg">
+      <h3>Pão de Alho</h3>
+      <p>R$ 22,00</p>
+      <div class="quantidade">
+        <button onclick="diminuir(this)">-</button>
+        <span>1</span>
+        <button onclick="aumentar(this)">+</button>
+      </div>
+      <button onclick="addCarrinho(this,'Pão de Alho',22)">Adicionar</button>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="carrinho-icon" onclick="toggleCarrinho()">
+  🛒 <span id="contador">0</span>
+</div>
+
+<div class="carrinho" id="carrinho">
+  <h3>Seu Pedido</h3>
+  <ul id="lista-carrinho"></ul>
+  <button onclick="finalizarPedido()">Finalizar no WhatsApp</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
